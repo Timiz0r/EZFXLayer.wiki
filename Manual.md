@@ -184,7 +184,7 @@ Toggling the hat off removes the hat and closes the mouth.
 
 ![toggle off, hat off, mouth closed](Manual/radial-menu-toggle-off.png)
 
-Pictured avatar is [Asty](https://booth.pm/ja/items/3559375) by Dracofenrir. Will get permission to use here once I can actually show it! Or change the screenshots if I can't.  
+Pictured avatar is [Asty](https://booth.pm/ja/items/3559375) by Furriverse.  
 Hat is from the [Witch Costume for Lila](https://booth.pm/ja/items/4170921) by Clil.
 
 ### Unity Editor-side changes
