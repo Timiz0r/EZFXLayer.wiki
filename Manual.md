@@ -6,18 +6,17 @@ During prerelease, there are two ways to install EZFXLayer. Both work perfectly 
 
 
 ### Via Git
-This is the easiest one! First, open the Package Manager window.
+This is the easiest one! First, copy this URL to your clipboard:
+`https://github.com/Timiz0r/EZFXLayer.git?path=/Packages/com.timiz0r.ezutils.ezfxlayer#0.0.1-prerelease5`
 
+Open the Package Manager window.
 ![open package manager via Window->Package Manager](Manual/open-package-manager.png)
 
-Select `Add a package from Git`.
+Select `Add a package from Git`, paste in the copied URL, and hit Enter.
 
 ![hit the plus button and add a package from git](Manual/add-package-from-git-url.png)
 
-Paste in this url and hit enter: `https://github.com/Timiz0r/EZFXLayer.git?path=/Packages/com.timiz0r.ezutils.ezfxlayer#0.0.1-prerelease3`
-
 ### Via package registry
-
 This is slightly more advanced, but it's what we'll be supporting more in the future.
 
 In Windows, navigate to your Unity project's Packages folder. Open the `manifest.json` file in your text editor
@@ -42,7 +41,7 @@ Then, add the package to the `dependencies` section.
 ```json
 {
   "dependencies": {
-    "com.timiz0r.ezutils.ezfxlayer": "0.0.1-prerelease3"
+    "com.timiz0r.ezutils.ezfxlayer": "0.0.1-prerelease5"
   }
 }
 ```
@@ -61,7 +60,6 @@ One way of doing so is to press `Ctrl-Shift-S`, and save the scene as a new file
 Later on, you can find your previous scene in the `Project` window, and double-click it to return to it.
 
 ## Create GameObjects to hold configuration
-
 First, hit `Ctrl-Shift-N`, followed by `Alt-Shift-N`. This will add two empty GameObjects to your scene.
 While the names don't technically matter, it's good to name them to keep things organized.
 Name the first one `EZFXLayer`. For the one inside `EZFXLayer`, name it after what you want to add a toggle for.
@@ -70,25 +68,25 @@ This example will be adding a hat, so it'll be named as such. Your hierarchy sho
 ![added an EZFXLayer gameobject and a child Hat gameobject](Manual/hierarchy.png)
 
 ## Reference configuration
-EZFXLayer needs to know what FX playable layer animator controller, VRC expression menu, and VRC expressions parameters
-to make a copy of and modify. Select your `EZFXLayer` GameObject, and, in the inspector,
-add an `EZFXLayer reference configuration`.
+EZFXLayer needs to know what `FX playable layer animator controller`, `VRC expression menu`, and `VRC expressions parameters`
+to make a copy of and modify. Such is the purpose of the `reference configuration`.
+Select your `EZFXLayer` GameObject, and, in the inspector, add an `EZFXLayer reference configuration`.
 
 ![in the inspector, Add Component, and select the right component](Manual/add-reference-configuration.png)
 
 There are a series of three buttons to create new ones, but your avatar may already have them configured.
-First, hit the `Populate from first avatar` button to use the artifacts from the first avatar. You may also choose to
+First, hit the `Populate from first avatar` button to use the assets from the first avatar. You may also choose to
 provide them manually.
 
 ![populate from first avatar](Manual/populate-from-first-avatar.png)
 
 In this example, there is only an FX controller configured on the avatar, not a menu nor parameters.
-The other two buttons can be used to create basic version of these artifacts.
+The other two buttons can be used to create basic version of these assets.
 
 ![create basic menu and parameters](Manual/create-default-menu-parameters.png)
 
 ## Animator layer configuration
-EZFXLayer now needs to be configured to create toggles into the artifacts configured in the reference configuration.
+EZFXLayer now needs to be configured to create toggles into the assets configured in the reference configuration.
 Into the other GameObject (`Hat` in this example), add an `EZFXLayer animator layer configuration` component.
 
 ![in the inspector, Add Component, and select the right component](Manual/add-layer-configuration.png)
@@ -107,7 +105,7 @@ within it another submenu of `Head` created or populated, and the toggle will be
 
 For this example, the `Clothing` menu path is used so that future clothing toggles can be put here.
 
-![](Manual/clothing-menu-path.png)
+![menu path setting set to `Clothing`](Manual/clothing-menu-path.png)
 
 ### Animations
 Skip the `Default animation` setting for a moment.
@@ -129,7 +127,7 @@ If a GameObject is added to the reference animation, it will be added and availa
 If a blendshape is removed from the reference animation, it will be removed and become unavailable in other animations.
 This ensures that it is not possible to forget to modify an animation -- a common error when done manually.
 
-For this example, the Hat GameObject will be dragged to the `Add GameObject` field to add it to the reference animation.
+For this example, the the avatar's Hat GameObject will be dragged to the `Add GameObject` field to add it to the reference animation.
 
 ![dragging the Hat gameobject to the reference animation's gameobject field](Manual/add-hat-gameobject.png)
 
@@ -190,7 +188,7 @@ Hat is from the [Witch Costume for Lila](https://booth.pm/ja/items/4170921) by C
 ### Unity Editor-side changes
 First, every avatar in the scene has been changed to use the same FX playable layer, menu, and parameters.
 It is not currently possible to create toggles for specific avatars in a scene,
-nor is it possible to restrict changes to specific avatars within a scene.
+nor is it possible to exclude avatars from receiving configuration from within a scene.
 The only workaround for this is to keep them in separate scenes. Eventually this will be supported.
 
 One benefit is that, even if some toggles do nothing, all the submenus and toggles are in the same position and don't
@@ -229,7 +227,7 @@ There is now only one GameObject and no blendshapes.
 
 And the mouth is closed, as expected.
 
-![](Manual/avatar-mouth-now-closed.png)
+![the mouth of the avatar is now closed](Manual/avatar-mouth-now-closed.png)
 
 
 ## Advanced configuration
