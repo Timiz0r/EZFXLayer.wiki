@@ -2,23 +2,13 @@
 
 # Manual
 ## Installation
-During prerelease, there are two ways to install EZFXLayer. Both work perfectly fine and depend on your scenario.
+The easiest way to install EZFXLayer is via the package that can be downloaded from BOOTH:
+https://nyanmamu.booth.pm/items/4192647
 
+This package will automatically install both EZFXLayer and
+the package manager that can be used to update it in the future.
 
-### Via Git
-This is the easiest one! First, copy this URL to your clipboard:
-`https://github.com/Timiz0r/EZFXLayer.git?path=/Packages/com.timiz0r.ezutils.ezfxlayer#0.0.1-prerelease5`
-
-Open the Package Manager window.
-![open package manager via Window->Package Manager](Manual/open-package-manager.png)
-
-Select `Add a package from Git`, paste in the copied URL, and hit Enter.
-
-![hit the plus button and add a package from git](Manual/add-package-from-git-url.png)
-
-### Via package registry
-This is slightly more advanced, but it's what we'll be supporting more in the future.
-
+### Manual
 In Windows, navigate to your Unity project's Packages folder. Open the `manifest.json` file in your text editor
 of choice, such as Notepad.
 
@@ -41,10 +31,13 @@ Then, add the package to the `dependencies` section.
 ```json
 {
   "dependencies": {
-    "com.timiz0r.ezutils.ezfxlayer": "0.0.1-prerelease5"
+    "com.timiz0r.ezutils.ezfxlayer": "version"
   }
 }
 ```
+
+バージョンの一覧はこちらです。
+https://dev.azure.com/timiz0r/EZUtils/_artifacts/feed/EZUtils/Npm/com.timiz0r.ezutils.ezfxlayer/versions/
 
 ## Uninstallation
 EZFXLayer can be removed from a project via the Package Manager window mentioned above.
