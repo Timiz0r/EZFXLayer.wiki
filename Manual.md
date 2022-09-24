@@ -40,9 +40,9 @@ Then, add the package to the `dependencies` section.
 https://dev.azure.com/timiz0r/EZUtils/_artifacts/feed/EZUtils/Npm/com.timiz0r.ezutils.ezfxlayer/versions/
 
 ## Uninstallation
-EZFXLayer can be removed from a project via EZUtils Package Manager.
+EZFXLayer can be updated and removed from a project via EZUtils Package Manager.
 
-![viewing in project packages to select and remove EZFXLayer](Manual/uninstall-ezfxlayer-package.png)
+![using the update or uninstall buttons within EZUtils Package Manager](Manual/update-uninstall-package.png)
 
 ## Prerequisite project setup if trying out
 There is normally no prerequisite setup required. Additionally, there is no need to backup your project either, though
