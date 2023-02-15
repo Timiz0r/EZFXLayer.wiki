@@ -36,7 +36,7 @@ Then, add the package to the `dependencies` section.
 }
 ```
 
-バージョンの一覧はこちらです。
+The list of versions can be found here:
 https://dev.azure.com/timiz0r/EZUtils/_artifacts/feed/EZUtils/Npm/com.timiz0r.ezutils.ezfxlayer/versions/
 
 ## Uninstallation
